@@ -32,6 +32,7 @@ public class EscapeRoom {
       */
       if (nextline.equals("right") || nextline.equals("r")) { 
         if (game.isTrap(m, 0)) { 
+          System.out.print("You encountered a trap");
           score += game.springTrap(m, 0);
           trap_count++;
         }
@@ -39,6 +40,7 @@ public class EscapeRoom {
       }
       else if (nextline.equals("left") || nextline.equals("l")) {
         if (game.isTrap(-m, 0)) {
+          System.out.print("You encountered a trap");
           score += game.springTrap(-m, 0);
           trap_count++;
         } 
@@ -46,6 +48,7 @@ public class EscapeRoom {
       }
       else if (nextline.equals("up") || nextline.equals("u")) {
         if (game.isTrap(0, -m)) {
+          System.out.print("You encountered a trap");
           score += game.springTrap(0, -m);
           trap_count++;
         }
@@ -53,6 +56,7 @@ public class EscapeRoom {
       }
       else if (nextline.equals("down") || nextline.equals("d")) {
         if (game.isTrap(0, m)) {
+          System.out.print("You encountered a trap");
           score += game.springTrap(0, m);
           trap_count++;
         }
@@ -61,6 +65,7 @@ public class EscapeRoom {
       //Jump ability: two instead of one but can't jump above walls
       else if (nextline.equals("jumpright") || nextline.equals("jump right") || nextline.equals("jr")) {
         if (game.isTrap(m, 0)) { 
+          System.out.print("You encountered a trap");
           score += game.springTrap(m, 0); 
           trap_count++;
         }
@@ -68,6 +73,7 @@ public class EscapeRoom {
       } 
       else if (nextline.equals("jumpleft") || nextline.equals("jump left") || nextline.equals("jl")) {
         if (game.isTrap(-m, 0)) {
+          System.out.print("You encountered a trap");
           score += game.springTrap(-m, 0);
           trap_count++;
         } 
@@ -75,6 +81,7 @@ public class EscapeRoom {
       } 
       else if (nextline.equals("jumpup") || nextline.equals("jump up") || nextline.equals("ju")) {
         if (game.isTrap(0, -m)) {
+          System.out.print("You encountered a trap");
           score += game.springTrap(0, -m);
           trap_count++;
         }
@@ -82,6 +89,7 @@ public class EscapeRoom {
       } 
       else if (nextline.equals("jumpdown") || nextline.equals("jump down") || nextline.equals("jd")) {
         if (game.isTrap(0, m)) {
+          System.out.print("You encountered a trap");
           score += game.springTrap(0, m);
           trap_count++;
         }
@@ -108,7 +116,7 @@ public class EscapeRoom {
         play = false;
       } 
       else {
-        //If there is a invalid command types, automatically lose 5 points
+        //If there is an invalid command type, automatically lose 5 points
         System.out.println("This is an invalid command! -5 points.");
         score -= 5;
       }
