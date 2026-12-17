@@ -93,7 +93,7 @@ public class EscapeRoom {
           score += game.springTrap(0, m);
           trap_count++;
         }
-        score += game.movePlayer(0, 2 * m);
+        score += game.movePlayer(0, 2 * m); //Goes twice the amount
       } 
       //When the user is above the prize, allows the ability to pick it up
       else if (nextline.equals("pickup") || nextline.equals("p")) {
@@ -109,11 +109,11 @@ public class EscapeRoom {
       else if (nextline.equals("replay")) {  
         System.out.println("Current score=" + score + ", steps=" + game.getSteps());
         System.out.println("Replaying game");
-        score += game.replay();
+        score += game.replay(); //has the game restart from the beginning
       }
       else if (nextline.equals("quit") || nextline.equals("q")) { 
         System.out.println("Quitting this game!"); 
-        play = false;
+        play = false; //quits the game
       } 
       else {
         //If there is an invalid command type, automatically lose 5 points
