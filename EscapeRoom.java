@@ -3,7 +3,7 @@ import java.util.Scanner;
 public class EscapeRoom {
   public static void main(String[] args) {      
     // welcome message
-    GameGUI.displayInstructions();
+    GameGUI.displayInstructions(); //Calls instructions from the GameGUI class
     
     GameGUI game = new GameGUI(); //object game from the gameGUI class initialized
     game.createBoard();
