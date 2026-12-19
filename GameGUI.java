@@ -58,11 +58,11 @@ public class GameGUI extends JComponent
 
   // game frame
   private JFrame frame;
+  public static void displayInstructions()
+    {
+        System.out.println("=== ESCAPE ROOM INSTRUCTIONS: Move using up, down, left, and right. \nUse jump to move two spaces, pickup to collect prizes. \nUse help to see all available commands, aquit when your done \nGood Luck to everyone!");
+    }
 
-  /**
-   * Constructor for the GameGUI class.
-   * Creates a frame with a background image and a player that will move around the board.
-   */
   public GameGUI()
   {
     
