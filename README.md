@@ -1,6 +1,6 @@
 # Escape-Room
 This is the Repository for Escape Room 1.4.1
-https://drive.google.com/file/d/1abgMWxZE7OiilFDBe_sCrxrEF7HjL73y/view?usp=sharing - Video Unedited
+https://drive.google.com/file/d/1xaMxJ9_1gw17FGI29ixCebY4xMyFEJaO/view?usp=sharing- Final Video Edits 
 
 Partner A= Calvin Partner B- Pranika BackLog:
 
@@ -21,6 +21,9 @@ Partner B: Added Help Menu (displays all valid commands without changing the sco
 Partner B: Implemented Replay Stats (displays score and step count before resetting), Quit Loop Exit, and Invalid Input Penalty (deducts points for unrecognized commands).
 Partner A:  Implemented Jump Traps and trap encounter message
 Partner A:Verified all Java & Clean Code Rubric Requirements (.equals() for Strings, if / else if / else branches, compound Boolean expression, ++, static/non-static GameGUI calls, and clear comments).
+
+Day 5:
+Partner B: Finished Editing the video and finished up backlog and readme.
 
 Pictures Without Output: 
 
